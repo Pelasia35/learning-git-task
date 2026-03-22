@@ -5,7 +5,7 @@ zakupy = {
 total = 0
 print("Lista zakupów")
 for key, values in zakupy.items():
-    print("Idę do", key, ",", "kupuję tu następujące rzeczy:", values, ".")
+    print("Idę do", key, ",", "kupuję tam:", values, ".")
 for produkt in zakupy:
     total += len(zakupy[produkt])
 print("W sumię kupuję", total, "produktów", ".")
