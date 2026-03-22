@@ -1,6 +1,6 @@
 zakupy = {
-    "Piekarnia": ["Chleb", "Bułki", "Pączek"],
-    "Warzywniak": ["Marchew", "Seler", "Rukola"]
+    "piekarnia": ["chleb", "bułki", "pączek"],
+    "warzywniak": ["marchew", "seler", "rukola"]
     }
 total = 0
 print("Lista zakupów")
