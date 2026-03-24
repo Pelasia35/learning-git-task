@@ -12,3 +12,4 @@ for key, values in zakupy.items():
 print("W sumię kupuję", total, "produktów", ".")
 print("nowa zmiana 1")
 print("nowa zmiana 2")
+print("Pozdrowienia dla mentora")
