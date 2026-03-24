@@ -11,3 +11,4 @@ for key, values in zakupy.items():
     total += len(values)
 print("W sumię kupuję", total, "produktów", ".")
 print("nowa zmiana 1")
+print("nowa zmiana 2")
